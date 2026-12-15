@@ -1,1 +1,1 @@
-{"name":"tongits-club","version":"1.0.0","private":true,"scripts":{"dev":"node server.js","start":"node server.js","test":"node test.js"},"engines":{"node":">=22"}}
+{"name":"tongits-club","version":"1.0.0","private":true,"scripts":{"dev":"node server.js","start":"node server.js","test":"node test.js"},"engines":{"node":">=22"},"dependencies":{"@vercel/analytics":"^2.0.1"}}
